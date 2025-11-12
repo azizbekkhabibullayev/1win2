@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>1win — Yuklab Olish & Bonuslar</title>
+
+  <!-- SEO meta (qisqacha) -->
+  <meta name="description" content="1win ilovasini yuklab oling — 100% welcome bonus, cashback va kundalik aksiyalar. Tez va xavfsiz.">
+  <meta name="theme-color" content="#071223">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    :root{
+      --bg-1:#05060a;--bg-2:#071223;
+      --gold-1:#ffd24d;--gold-2:#ffb300;
+      --neon-blue:#00d0ff;
+      --muted:rgba(255,255,255,0.08);
+      --glass:rgba(255,255,255,0.04);
+      --radius:14px;
+      --text:#e6eef8;
+      --max-width:1100px;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+    body{
+      font-family:"Poppins",system-ui,Segoe UI, sans-serif;
+      background:
+        radial-gradient(1200px 600px at 10% 10%, rgba(0,208,255,0.03), transparent 8%),
+        radial-gradient(900px 400px at 90% 80%, rgba(255,179,0,0.02), transparent 6%),
+        linear-gradient(180deg,var(--bg-1),var(--bg-2) 60%);
+      color:var(--text);-webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;overflow-x:hidden;line-height:1.45;
+    }
+
+    .container{width:94%;max-width:var(--max-width);margin:0 auto;padding:18px}
+
+    /* Header */
+    header{
+      position:fixed;left:12px;right:12px;top:12px;z-index:1200;
+      display:flex;align-items:center;justify-content:space-between;
+      padding:10px 14px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:12px;backdrop-filter:blur(8px);
+      box-shadow:0 10px 30px rgba(0,0,0,0.6);
+    }
+    .logo{display:flex;flex-direction:column;gap:0}
+    .logo .brand{
+      font-weight:800;font-size:1.05rem;
+      background:linear-gradient(90deg,var(--gold-1),var(--gold-2));-webkit-background-clip:text;color:transparent;
+    }
+    .logo .s{font-size:0.7rem;color:rgba(255,255,255,0.45);margin-top:-2px}
+
+    nav{display:flex;gap:12px;align-items:center}
+    nav a{color:rgba(230,238,248,0.9);text-decoration:none;padding:8px 10px;border-radius:8px;font-weight:600;transition:all .18s}
+    nav a:active, nav a:focus{outline:2px solid rgba(255,255,255,0.03)}
+    nav a:hover{color:var(--neon-blue);transform:translateY(-3px)}
+
+    .cta-wrap{display:flex;gap:10px;align-items:center}
+    .btn{border:0;padding:10px 14px;border-radius:999px;font-weight:700;cursor:pointer;display:inline-flex;gap:10px;align-items:center;transition:transform .14s,box-shadow .14s}
+    .btn:active{transform:translateY(1px)}
+    .btn-download{
+      background:linear-gradient(90deg,var(--gold-1),var(--gold-2));color:#041018;box-shadow:0 8px 32px rgba(255,179,0,0.12);
+    }
+    .btn-register{
+      background:linear-gradient(90deg, rgba(0,208,255,0.08), rgba(0,208,255,0.04));color:var(--neon-blue);border:1px solid rgba(0,208,255,0.08);
+      box-shadow:0 8px 28px rgba(0,208,255,0.04);
+    }
+
+    .hamburger{display:none;background:transparent;border:0;color:var(--text);font-size:1.15rem;padding:6px;border-radius:8px}
+
+    /* Hero */
+    .hero{min-height:84vh;padding-top:84px;display:grid;grid-template-columns:1fr 420px;gap:22px;align-items:center}
+    @media(max-width:980px){.hero{grid-template-columns:1fr}}
+    .hero-left{padding:12px}
+    .eyebrow{display:inline-block;background:linear-gradient(90deg,rgba(0,208,255,0.06),rgba(255,179,0,0.03));padding:6px 10px;border-radius:999px;color:var(--neon-blue);font-weight:700;margin-bottom:12px;font-size:0.85rem}
+    h1{font-size:2.4rem;line-height:1.04;margin-bottom:12px}
+    h1 .gold{background:linear-gradient(90deg,var(--gold-1),var(--gold-2));-webkit-background-clip:text;color:transparent}
+    .lead{color:rgba(230,238,248,0.9);margin-bottom:16px;font-size:1rem;max-width:680px}
+
+    .hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
+    /* Mobile: make CTA full width */
+    .cta-full{min-width:170px}
+    @media(max-width:640px){
+      .hero{padding-top:76px}
+      .hero-right{display:none}
+      .hamburger{display:inline-block}
+      nav{display:none}
+      .hero-ctas{flex-direction:column;align-items:stretch}
+      .btn{width:100%;justify-content:center;padding:14px 18px}
+      .btn-download{font-size:1.05rem}
+      .lead{font-size:0.95rem}
+      header{left:8px;right:8px}
+    }
+
+    /* Hero right card */
+    .hero-right{position:relative;padding:18px;border-radius:16px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.03);backdrop-filter:blur(8px);box-shadow:0 20px 60px rgba(2,10,25,0.6)}
+    .device-mock{width:100%;height:360px;border-radius:12px;background:linear-gradient(180deg, rgba(6,16,24,0.9), rgba(3,8,12,0.95));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:16px;position:relative}
+    .mock-screen{width:86%;height:78%;border-radius:10px;background:linear-gradient(180deg, rgba(0,0,0,0.18), rgba(0,0,0,0.46));border:1px solid rgba(255,255,255,0.02);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px;position:relative}
+    .balance{font-weight:800;font-size:1.4rem;background:linear-gradient(90deg,var(--gold-1),var(--gold-2));-webkit-background-clip:text;color:transparent}
+
+    /* Bonuses */
+    .section{padding:60px 0}
+    .title{display:flex;align-items:center;justify-content:space-between;gap:14px}
+    .title h2{font-size:1.25rem;color:var(--gold-1)}
+    .bonus-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
+    @media(max-width:980px){.bonus-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:640px){
+  .hamburger{display:inline-block;}
+  nav{display:none;flex-direction:column;gap:12px;}
+  nav.show{display:flex;position:absolute;top:64px;right:12px;background:linear-gradient(180deg, rgba(0,0,0,0.6), rgba(0,0,0,0.7));padding:12px;border-radius:10px;box-shadow:0 10px 36px rgba(0,0,0,0.6);}
+  nav a{padding:10px; width:100%; text-align:center;}
+  nav .cta-mobile{display:flex;flex-direction:column;gap:10px;margin-top:12px;}
+  nav .cta-mobile button{width:100%;justify-content:center;}
+}
+
+    @media(max-width:640px){.bonus-grid{grid-template-columns:1fr;gap:12px}}
+    .bonus-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);position:relative;overflow:hidden;transition:transform .28s,box-shadow .28s}
+    .bonus-card:active{transform:scale(0.995)}
+    .bonus-card:hover{transform:translateY(-8px);box-shadow:0 24px 60px rgba(0,0,0,0.6)}
+    .tag{display:inline-block;padding:6px 8px;border-radius:999px;background:rgba(255,255,255,0.02);font-weight:700;margin-bottom:10px;font-size:0.85rem}
+    .bonus-amount{font-weight:900;font-size:1.4rem;background:linear-gradient(90deg,var(--neon-blue),var(--gold-1));-webkit-background-clip:text;color:transparent;margin-bottom:10px}
+
+    .claim-btn{display:inline-flex;align-items:center;gap:10px;padding:9px 12px;border-radius:999px;border:0;cursor:pointer;font-weight:800;background:linear-gradient(90deg,var(--neon-blue),rgba(0,208,255,0.12));color:var(--neon-blue);box-shadow:0 8px 30px rgba(0,208,255,0.06);transition:transform .14s}
+    .claim-btn:active{transform:translateY(1px)}
+    .badge{position:absolute;right:-34px;top:-26px;transform:rotate(18deg);background:linear-gradient(90deg,var(--gold-1),var(--gold-2));color:#031018;padding:8px 44px;border-radius:10px;font-weight:800;box-shadow:0 12px 40px rgba(255,179,0,0.06)}
+
+    /* Stats */
+    .stats{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+    .stat{flex:1 1 140px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.03);text-align:center}
+    .stat .num{font-size:1.2rem;font-weight:800;color:var(--gold-1)}
+    .stat .label{font-size:0.85rem;color:rgba(230,238,248,0.75)}
+
+    /* Features */
+    .features-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+    @media(max-width:640px){.features-grid{grid-template-columns:1fr}}
+    .feature{padding:12px;background:rgba(255,255,255,0.02);border-radius:10px;border:1px solid rgba(255,255,255,0.03);text-align:center}
+
+    /* Modal */
+    .modal{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(1,6,12,0.6);z-index:1400;opacity:0;pointer-events:none;transition:opacity .18s}
+    .modal.show{opacity:1;pointer-events:all}
+    .modal-card{width:min(520px,94%);background:linear-gradient(180deg,#071523,#041020);padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);text-align:center}
+    .progress-wrap{background:rgba(255,255,255,0.03);height:12px;border-radius:999px;margin:18px 0;overflow:hidden}
+    .progress-bar{height:100%;width:0;background:linear-gradient(90deg,var(--neon-blue),var(--gold-1));transition:width .18s linear}
+    .modal .btn{min-width:120px}
+
+    /* Toast */
+    #toast{position:fixed;right:16px;bottom:16px;background:linear-gradient(90deg,var(--neon-blue),var(--gold-1));color:#041018;padding:10px 14px;border-radius:10px;box-shadow:0 10px 40px rgba(0,208,255,0.06);display:none;z-index:1500;font-weight:800}
+
+    /* Reveal */
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+    .reveal.show{opacity:1;transform:translateY(0)}
+  </style>
+</head>
+<body>
+
+  <header class="container" id="siteHeader">
+    <div class="logo" aria-hidden="true">
+      <div class="brand">1win</div>
+      <div class="s">Play & Win</div>
+    </div>
+
+    <nav aria-label="Asosiy menyu">
+      <a href="#bonuses">Bonuslar</a>
+      <a href="#stats">Statistika</a>
+      <a href="#features">Imkoniyatlar</a>
+      <div class="cta-wrap">
+        <a class="btn btn-download"id="openDownload" role="button" aria-label="Yuklab olish" href="./1win.apk" download><i class="fa fa-download" aria-hidden="true"></i>Yuklab olish</a>
+        <button class="btn btn-register" id="goRegister" role="button" aria-label="Ro'yxatdan o'tish"><i class="fa fa-user-plus" aria-hidden="true"></i> Ro'yxatdan o'tish</button>
+
+      </div>
+    </nav>
+    <button class="hamburger" id="hambtn" aria-label="Menyu"><i class="fa fa-bars"></i></button>
+   
+  </header>
+
+  <main class="container" style="padding-top:22px;">
+
+    <!-- HERO -->
+    <section class="hero" id="home" aria-labelledby="heroTitle">
+      <div class="hero-left">
+        <span class="eyebrow">Yangi & Eksklyuziv</span>
+        <h1 id="heroTitle">O'ynang, <span class="gold">bonus</span> oling va g'alaba qozoning!</h1>
+        <p class="lead">1win mobil ilovasi — tezkor, ishonchli va ko‘p bonusi bilan. Ilovani yuklab oling va maxsus sovg'alarni darhol oling.</p>
+
+        <div class="hero-ctas">
+           <a href="./1win.apk" download class="btn btn-download cta-full" id="heroDownload" aria-label="Yuklab olish (hero)"><i class="fa fa-download" aria-hidden="true"></i> Yuklab olish</a>
+          <button class="btn btn-register cta-full" id="heroRegister" aria-label="Ro'yxatdan o'tish (hero)"> <i class="fa fa-user-plus" aria-hidden="true"></i> Ro'yxatdan o'tish</button>
+        </div>
+
+        <!-- quick stats -->
+        <div class="stats reveal" style="margin-top:18px">
+          <div class="stat">
+            <div class="num" data-target="125000">0</div>
+            <div class="label">Foydalanuvchi</div>
+          </div>
+          <div class="stat">
+            <div class="num" data-target="12000">0</div>
+            <div class="label">O'yinlar</div>
+          </div>
+          <div class="stat">
+            <div class="num" data-target="98">0</div>
+            <div class="label">Ishonch (%)</div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-right reveal" aria-hidden="true">
+        <div class="device-mock" role="img" aria-label="Mobil ilova preview">
+          <div class="mock-screen">
+            <div style="display:flex;align-items:center;gap:10px;width:100%">
+              <div style="width:44px;height:44px;border-radius:10px;background:linear-gradient(90deg,var(--neon-blue),rgba(0,208,255,0.08));display:flex;align-items:center;justify-content:center">
+                <i class="fa fa-star" style="color:var(--neon-blue)"></i>
+              </div>
+              <div style="text-align:left">
+                <div style="font-size:0.8rem;opacity:0.8">Hisobingiz</div>
+                <div class="balance">₮ 1,254.00</div>
+              </div>
+            </div>
+
+            <div style="display:flex;gap:8px;margin-top:14px">
+              <div style="background:rgba(255,255,255,0.02);padding:8px 10px;border-radius:8px;font-weight:700">Live</div>
+              <div style="background:rgba(255,255,255,0.02);padding:8px 10px;border-radius:8px;font-weight:700">Casino</div>
+              <div style="background:rgba(255,255,255,0.02);padding:8px 10px;border-radius:8px;font-weight:700">Sport</div>
+            </div>
+
+            <div style="position:absolute;bottom:12px;left:12px;right:12px;display:flex;gap:8px;justify-content:space-between">
+              <button class="btn btn-register" style="padding:8px 10px;font-size:0.9rem">Kirish</button>
+              <button class="btn btn-download" style="padding:8px 10px;font-size:0.9rem">Depozit</button>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- BONUSLAR -->
+    <section id="bonuses" class="section reveal">
+      <div class="title">
+        <h2>Bonuslar & Aksiyalar</h2>
+        <div><small style="color:rgba(230,238,248,0.6)">Eng yangi takliflar — faqat mobil foydalanuvchilar uchun</small></div>
+      </div>
+
+      <div class="bonus-grid">
+        <div class="bonus-card" data-bonus="welcome" tabindex="0" aria-label="100% Welcome Bonus">
+          <div class="badge">HOT</div>
+          <div class="tag">Yangi foydalanuvchi</div>
+          <h3>100% Welcome Bonus</h3>
+          <p>Birinchi depozitingizga 100% gacha bonus. Minimal depozit: ₮5 000.</p>
+          <div class="bonus-amount">+100%</div>
+          <button class="claim-btn" onclick="claim('welcome')" aria-label="Claim welcome bonus"><i class="fa fa-gift"></i> Claim</button>
+        </div>
+
+        <div class="bonus-card" data-bonus="friend" tabindex="0" aria-label="Do'stni taklif qilish bonusi">
+          <div class="tag">Do'stni taklif qil</div>
+          <h3>Do'stni taklif qil — ₮20 000</h3>
+          <p>Do'stingiz ro'yxatdan o'tsa va depozit qilsa — ikkalangizga sovg'a.</p>
+          <div class="bonus-amount">₮ 20,000</div>
+          <button class="claim-btn" onclick="claim('friend')" aria-label="Invite friend bonus"><i class="fa fa-user-friends"></i> Taklif</button>
+        </div>
+
+        <div class="bonus-card" data-bonus="cashback" tabindex="0" aria-label="Cashback bonusi">
+          <div class="tag">Haftalik</div>
+          <h3>10% Cashback Haftalik</h3>
+          <p>Har hafta sizning xatarlar uchun 10% cashback.</p>
+          <div class="bonus-amount">10% Cashback</div>
+          <button class="claim-btn" onclick="claim('cashback')" aria-label="Cashback details"><i class="fa fa-undo"></i> Batafsil</button>
+        </div>
+
+        <div class="bonus-card" data-bonus="spin" tabindex="0" aria-label="Kunlik Free Spin">
+          <div class="tag">Kunlik</div>
+          <h3>Kunlik Free Spin</h3>
+          <p>Har kuni ilovada faollik qilgan foydalanuvchilarga bepul spinlar.</p>
+          <div class="bonus-amount">x5 Spin</div>
+          <button class="claim-btn" onclick="claim('spin')" aria-label="Daily spin"><i class="fa fa-sync"></i> Ro'yxatdan o'ting</button>
+        </div>
+
+        <div class="bonus-card" data-bonus="tournament" tabindex="0" aria-label="Haftalik turnir">
+          <div class="tag">Turnir</div>
+          <h3>Haftalik Turnir</h3>
+          <p>Turnirdagi eng yaxshi 10 o'yinchi sovrinlar oladi.</p>
+          <div class="bonus-amount">Prizepool ₮ 5,000,000</div>
+          <button class="claim-btn" onclick="claim('tournament')" aria-label="Tournament register"><i class="fa fa-trophy"></i> Ro'yxatdan o'tish</button>
+        </div>
+
+        <div class="bonus-card" data-bonus="vip" tabindex="0" aria-label="VIP taklif">
+          <div class="tag">VIP</div>
+          <h3>VIP Cashback & Support</h3>
+          <p>VIP foydalanuvchilar uchun eksklyuziv cashback va shaxsiy menejer.</p>
+          <div class="bonus-amount">VIP Qo'llab-quvvatlash</div>
+          <button class="claim-btn" onclick="claim('vip')" aria-label="Join VIP"><i class="fa fa-crown"></i> Qo'shilish</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATISTIKA -->
+    <section id="stats" class="section reveal">
+      <div class="title">
+        <h2>Platforma statistikasi</h2>
+        <div><small style="color:rgba(230,238,248,0.6)">So'nggi yangilanish: <strong>11 Nov 2025</strong></small></div>
+      </div>
+
+      <div class="stats reveal" style="margin-top:12px">
+        <div class="stat"><div class="num" data-target="125000">0</div><div class="label">Faol foydalanuvchilar</div></div>
+        <div class="stat"><div class="num" data-target="34000">0</div><div class="label">Oylik o‘yinlar</div></div>
+        <div class="stat"><div class="num" data-target="98">0</div><div class="label">Mijozlar qoniqishi (%)</div></div>
+        <div class="stat"><div class="num" data-target="120000000">0</div><div class="label">To‘lovlar (₮)</div></div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="section reveal">
+      <div class="title"><h2>Imkoniyatlar</h2><div><small style="color:rgba(230,238,248,0.6)">Ishonchli, tez va xavfsiz</small></div></div>
+      <div class="features-grid">
+        <div class="feature"><i class="fa fa-shield-alt" style="font-size:1.1rem;color:var(--neon-blue)"></i><h4 style="margin-top:8px">Yuqori xavfsizlik</h4><p style="font-size:0.88rem;color:rgba(230,238,248,0.75)">SSL, 2FA, shifrlash</p></div>
+        <div class="feature"><i class="fa fa-bolt" style="font-size:1.1rem;color:var(--neon-blue)"></i><h4 style="margin-top:8px">Tez ishlash</h4><p style="font-size:0.88rem;color:rgba(230,238,248,0.75)">Optimallashtirilgan serverlar</p></div>
+        <div class="feature"><i class="fa fa-mobile" style="font-size:1.1rem;color:var(--neon-blue)"></i><h4 style="margin-top:8px">Yaxshi interfeys</h4><p style="font-size:0.88rem;color:rgba(230,238,248,0.75)">Oddiy va intuitiv</p></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="container" role="contentinfo">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div><strong style="background:linear-gradient(90deg,var(--gold-1),var(--gold-2));-webkit-background-clip:text;color:transparent">1win</strong>
+      <div style="font-size:0.9rem;color:rgba(230,238,248,0.6)">© 2025. Barcha huquqlar himoyalangan. 18+.</div></div>
+      <div style="display:flex;gap:12px;align-items:center"><a href="#" style="color:rgba(230,238,248,0.7)">Maxfiylik</a><a href="#" style="color:rgba(230,238,248,0.7)">Qo'llab-quvvatlash</a></div>
+    </div>
+  </footer>
+
+  <!-- Modal (download) -->
+  <div class="modal" id="downloadModal" role="dialog" aria-hidden="true" aria-modal="true">
+    <div class="modal-card reveal" role="document">
+      <h3>Yuklab olish</h3>
+      <p>Fayl: <strong>1win_app_v2.4.1.apk</strong> — Hajmi: <strong>4.4 MB</strong></p>
+
+      <div class="progress-wrap" aria-hidden="true">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+
+      <div id="downloadText" style="margin-top:6px;color:rgba(230,238,248,0.75)">Yuklab olinmoqda: <strong id="progressPerc">0%</strong></div>
+
+      <div style="margin-top:12px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+        <button class="btn btn-register" id="cancelDownload" aria-label="Bekor qilish">Bekor qilish</button>
+        <a class="btn btn-download" id="modalInstall" href="#" style="display:none" aria-label="O'rnatish">O'rnatish</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    // Accessibility & basic interactions + mobile fixes
+
+    // Mobile nav toggle
+    const hambtn = document.getElementById('hambtn');
+    const nav = document.querySelector('nav');
+    hambtn && hambtn.addEventListener('click', () => {
+      if (nav.style.display === 'flex') {
+        nav.style.display = 'none';
+        hambtn.setAttribute('aria-expanded','false');
+      } else {
+        nav.style.display = 'flex';
+        nav.style.flexDirection = 'column';
+        nav.style.position = 'absolute';
+        nav.style.right = '12px';
+        nav.style.top = '64px';
+        nav.style.background = 'linear-gradient(180deg, rgba(0,0,0,0.6), rgba(0,0,0,0.7))';
+        nav.style.padding = '10px';
+        nav.style.borderRadius = '10px';
+        nav.style.boxShadow = '0 10px 36px rgba(0,0,0,0.6)';
+        hambtn.setAttribute('aria-expanded','true');
+      }
+    });
+
+    // Register button -> external link
+    document.querySelectorAll('#goRegister,#heroRegister').forEach(btn=>{
+      btn.addEventListener('click', ()=> window.open('https://1wlugj.com/?p=8ko2','_blank'));
+    });
+
+    // Download modal simulation (responsive)
+    const openDownloadBtns = document.querySelectorAll('#openDownload,#heroDownload');
+    const modal = document.getElementById('downloadModal');
+    const progressBar = document.getElementById('progressBar');
+    const progressPerc = document.getElementById('progressPerc');
+    const cancelDownload = document.getElementById('cancelDownload');
+    const installBtn = document.getElementById('modalInstall');
+
+    let downloadInterval=null;
+    function startDownloadSim(){
+      modal.classList.add('show');
+      modal.setAttribute('aria-hidden','false');
+      progressBar.style.width='0%';progressPerc.innerText='0%';installBtn.style.display='none';
+      let progress=0;
+      downloadInterval = setInterval(()=>{
+        progress += Math.random()*14;
+        if(progress>=100){
+          progress=100; clearInterval(downloadInterval);
+          progressBar.style.width='100%'; progressPerc.innerText='100%';
+          document.getElementById('downloadText').innerHTML = '<strong style="color:var(--gold-1)">Yuklab olish yakunlandi!</strong>';
+          installBtn.style.display='inline-flex';
+          installBtn.href = '';
+        } else {
+          progressBar.style.width = Math.round(progress) + '%';
+          progressPerc.innerText = Math.round(progress) + '%';
+        }
+      }, 420);
+    }
+    openDownloadBtns.forEach(b=>b.addEventListener('click', startDownloadSim));
+    cancelDownload.addEventListener('click', ()=>{ modal.classList.remove('show'); modal.setAttribute('aria-hidden','true'); clearInterval(downloadInterval); });
+
+    // Close modal when clicking background
+    modal.addEventListener('click', e => { if(e.target === modal){ modal.classList.remove('show'); modal.setAttribute('aria-hidden','true'); clearInterval(downloadInterval); }});
+    document.addEventListener('keydown', e => { if(e.key==='Escape'){ modal.classList.remove('show'); modal.setAttribute('aria-hidden','true'); clearInterval(downloadInterval); }});
+
+    // Scroll reveal (IntersectionObserver)
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){ entry.target.classList.add('show'); io.unobserve(entry.target); }
+      });
+    }, {threshold: 0.12});
+    document.querySelectorAll('.reveal, .bonus-card, .stat, .feature, .hero-right').forEach(el=> io.observe(el));
+
+    // Count-up numbers (starts when visible)
+    function animateCount(el,target,duration=1600){
+      const start = 0; const end = parseInt(target,10);
+      const range = end - start; const startTime = performance.now();
+      function step(now){
+        const elapsed = now - startTime; const progress = Math.min(elapsed/duration,1); const ease = 1 - Math.pow(1 - progress, 3);
+        const current = Math.floor(start + range * ease);
+        el.innerText = current.toLocaleString();
+        if(progress < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    }
+    document.querySelectorAll('.num').forEach(el=>{
+      const targ = el.dataset.target || el.innerText || '0';
+      const obs = new IntersectionObserver(entries=>{
+        entries.forEach(entry=>{
+          if(entry.isIntersecting){ animateCount(el,targ); obs.unobserve(entry.target); }
+        });
+      },{threshold:0.3});
+      obs.observe(el);
+    });
+
+    // Claim bonus -> toast
+    function claim(code){
+      const toast = document.getElementById('toast');
+      const messages = {
+        welcome: "Welcome Bonus (+100%) aktiv! Ro'yxatdan o‘ting va depozit qiling.",
+        friend: "Do'stingizni taklif qiling — sovg'alar sizni kutmoqda!",
+        cashback: "Cashback haftalik aktiv. Har hafta tekshiring.",
+        spin: "Kunlik Free Spin — ilovada faol bo'ling!",
+        tournament: "Turnir: ro'yxatdan o'tdingiz. Omad tilaymiz!",
+        vip: "VIP arizangiz qabul qilindi. Menejer tez orada bog'lanadi."
+      };
+      toast.innerText = messages[code] || "Bonus aktivlashdi!";
+      toast.style.display = 'block'; toast.style.opacity = '1';
+      setTimeout(()=>{ toast.style.opacity = '0'; setTimeout(()=> toast.style.display = 'none',300); }, 3800);
+
+      const card = document.querySelector(`.bonus-card[data-bonus="${code}"]`);
+      if(card){
+        card.animate([{ transform:'scale(1)' },{ transform:'scale(1.03)' },{ transform:'scale(1)' }], { duration:700, easing:'ease-out' });
+      }
+    }
+
+    // Small UX: ensure nav hidden on resize > restore
+    window.addEventListener('resize', ()=>{ if(window.innerWidth > 980){ nav.style.display = 'flex'; nav.style.position='static'; nav.style.background='transparent'; nav.style.padding='0'; } });
+
+    // Add role attrs to buttons
+    document.querySelectorAll('button').forEach(b => b.setAttribute('role','button'));
+  </script>
+</body>
+</html>
